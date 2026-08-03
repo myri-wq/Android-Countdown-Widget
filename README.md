@@ -72,7 +72,7 @@ app/src/main/kotlin/com/countdown/widget/
 
 ## 许可证
 
-本项目目前未附带开源许可证（All Rights Reserved）。如需允许他人分发、修改或商用，请在发布前补充 LICENSE 文件。
+本项目基于 [MIT License](LICENSE) 开源发布（Copyright © 2026 myri-wq）。允许任何人免费使用、复制、修改、合并、发布、分发、再许可与销售本软件副本，详情请参阅根目录 [LICENSE](LICENSE) 文件。
 
 ---
 
