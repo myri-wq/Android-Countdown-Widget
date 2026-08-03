@@ -1,0 +1,48 @@
+schema: spec-driven
+
+context: |
+  Project: CountdownWidget - a home screen countdown widget app for Android 11+.
+  Full project definition lives in openspec/project_spec.md. Read it before
+  proposing changes.
+
+  Tech stack:
+    - Kotlin (JVM target 17), Gradle 8.14.5 + AGP 8.13.2, KSP for annotation processing
+    - Jetpack Compose + Material3 for the in-app UI
+    - Jetpack Glance 1.1.1 for the home screen App Widget
+    - Room 2.8.1 for local persistence (single source of truth, no network layer)
+
+  Platform constraints:
+    - minSdk 30 (Android 11) is a hard floor; do not use APIs below it without
+      a compat path, and do not raise it.
+    - compileSdk / targetSdk 36.
+    - Widget rendering must stay inside Glance; RemoteViews is not used directly.
+
+  Conventions:
+    - Kotlin source lives in app/src/main/kotlin (no java/ tree).
+    - Dependency versions are declared only in gradle/libs.versions.toml. Never
+      hardcode a version in a build.gradle.kts file.
+    - Offline-first: no INTERNET permission, no network I/O. (Glance pulls in
+      WorkManager, which contributes some permissions transitively - that is
+      expected and is not app code doing networking.)
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

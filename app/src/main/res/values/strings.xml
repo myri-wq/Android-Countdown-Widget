@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Simplified Chinese is the project's default locale, so the copy lives directly
+  in values/ rather than in values-zh-rCN/. That makes Chinese the fallback for
+  every device language, which is what "single-locale product" means here - a
+  device set to English still renders Chinese instead of falling back to
+  untranslated keys.
+-->
+<resources>
+    <string name="app_name">倒计时</string>
+
+    <!-- List screen -->
+    <string name="list_empty_title">还没有倒计时</string>
+    <string name="list_empty_body">点击右下角的 + 号，添加第一个想要倒数的日子。</string>
+    <string name="action_add_countdown">添加倒计时</string>
+
+    <!--
+      Day counts.
+
+      Chinese has no singular/plural distinction, so each plural carries the same
+      text in both quantities. The forms are kept (rather than collapsed into a
+      plain string) so the formatter's API and its callers stay unchanged.
+
+      The card and the widget render the figure and its qualifier as two separate
+      elements - a large numeral above a small word - so the qualifier here is the
+      suffix only ("天后"), giving "16 / 天后". The *_phrase strings carry the full
+      sentence and are used for the accessibility description, where the number and
+      its unit must be read as one phrase.
+    -->
+    <string name="countdown_today">今天</string>
+    <plurals name="countdown_days_remaining">
+        <item quantity="one">天后</item>
+        <item quantity="other">天后</item>
+    </plurals>
+    <plurals name="countdown_days_elapsed">
+        <item quantity="one">天前</item>
+        <item quantity="other">天前</item>
+    </plurals>
+    <plurals name="countdown_remaining_phrase">
+        <item quantity="one">剩 %1$d 天</item>
+        <item quantity="other">剩 %1$d 天</item>
+    </plurals>
+    <plurals name="countdown_elapsed_phrase">
+        <item quantity="one">已过去 %1$d 天</item>
+        <item quantity="other">已过去 %1$d 天</item>
+    </plurals>
+
+    <!-- Add / edit dialog -->
+    <string name="editor_title_create">新建倒计时</string>
+    <string name="editor_title_edit">编辑倒计时</string>
+    <string name="editor_field_title">事件名称</string>
+    <string name="editor_title_counter">%1$d/%2$d</string>
+    <string name="editor_error_title_blank">请输入事件名称。</string>
+    <string name="editor_error_title_too_long">名称最多 %1$d 个字。</string>
+    <string name="editor_field_date">目标日期</string>
+    <string name="editor_field_theme">卡片主题配色</string>
+    <string name="editor_action_save">保存</string>
+    <string name="editor_action_cancel">取消</string>
+    <string name="editor_action_delete">删除</string>
+    <string name="editor_theme_selected">%1$s，已选中</string>
+
+    <!-- Theme names -->
+    <string name="theme_pure_white">纯白</string>
+    <string name="theme_classic_black">经典黑</string>
+    <string name="theme_vibrant_orange">活力橙</string>
+    <string name="theme_macaron_pink">马卡龙粉</string>
+    <string name="theme_morandi_green">莫兰迪绿</string>
+    <string name="theme_system_dynamic">系统动态取色</string>
+
+    <!-- Widget surface -->
+    <string name="widget_empty_prompt">点击添加倒计时</string>
+    <string name="widget_page_previous">◀</string>
+    <string name="widget_page_next">▶</string>
+    <string name="widget_page_indicator">%1$d/%2$d</string>
+
+    <!-- App widget size variants, shown in the system widget picker. -->
+    <string name="widget_label_standard">倒计时</string>
+    <string name="widget_label_compact">倒计时（小）</string>
+    <string name="widget_label_wide">倒计时（宽）</string>
+    <string name="widget_label_large">倒计时（大）</string>
+    <string name="widget_description_standard">显示剩余天数、完整名称与目标日期。</string>
+    <string name="widget_description_compact">仅显示剩余天数，一眼看清。</string>
+    <string name="widget_description_wide">一行宽屏显示剩余天数与完整信息。</string>
+    <string name="widget_description_large">大号方形，天数与名称显示最清楚。</string>
+
+    <!-- Background photo -->
+    <string name="editor_field_background">背景图片</string>
+    <string name="editor_action_pick_background">从相册选择</string>
+    <string name="editor_action_change_background">更换图片</string>
+    <string name="editor_action_clear_background">清除背景图</string>
+    <string name="editor_background_none">未设置，使用主题配色</string>
+    <string name="editor_background_selected">已选择自定义背景图</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Large countdown widget: 3 columns x 3 rows (square).
+
+  Grid formula 70 * cells - 30 dp:
+    3 cells -> 180dp (both axes, since this variant is square)
+
+  The only variant taller than 2 rows. targetCellWidth/Height drive API 31+;
+  minWidth/minHeight are the API 30 baseline, and the two must agree.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_description_large"
+    android:initialLayout="@layout/glance_default_loading_layout"
+    android:minWidth="180dp"
+    android:minHeight="180dp"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="180dp"
+    android:previewLayout="@layout/glance_default_loading_layout"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="3"
+    android:targetCellHeight="3"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />
